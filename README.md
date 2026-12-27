@@ -100,5 +100,8 @@ for (script in c("01_prepare.R", "02_deseq2.R", "03_figures.R", "04_survival.R",
 - R session details are in `results/sessionInfo.txt`.
 
 ## GenAI use
+I used Claude (Anthropic) in collaborative mode for:
 
-Claude (Anthropic) was used to draft the report text, rephrase it in a professional style, suggest references, overview and help write the README. 
+Component 2: Improving the clarity of results descriptions and formatting figures and tables.
+Component 3: Explaining R functions, debugging scripts and suggesting code improvements.
+Component 5: Reviewing and improving the README's clarity and presentation.
