@@ -101,4 +101,4 @@ for (script in c("01_prepare.R", "02_deseq2.R", "03_figures.R", "04_survival.R",
 
 ## GenAI use
 
-Claude (Anthropic) was used to write the analysis scripts and this README, to help interpret the output and to draft the report text. The scripts were run by the author.
+Claude (Anthropic) was used to draft the report text, rephrase it in a professional style, suggest references, overview and help write the README. 
