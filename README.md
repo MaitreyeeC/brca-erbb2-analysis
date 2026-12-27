@@ -93,7 +93,7 @@ for (script in c("01_prepare.R", "02_deseq2.R", "03_figures.R", "04_survival.R",
 
 ## Good to know
 
-- Data were downloaded on 27 December 2026. Later downloads may differ if cBioPortal updates the studies.
+- Data were downloaded on 21 December 2026. Later downloads may differ if cBioPortal updates the studies.
 - TCGA values are RSEM estimates, rounded to whole numbers for DESeq2, so p-values are approximate.
 - The TCGA survival curve uses the same patients that trained the model, so it looks better than it would in new patients.
 - `results/deseq.rds` is too large for GitHub. Running `02_deseq2.R` recreates it.
